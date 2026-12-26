@@ -528,3 +528,4 @@ h1,h2,h3,.close b{font-weight:700}
 .slab-view{height:46%}.calc output{min-height:620px}.calc-in .two-in+.fld{margin-top:26px}
 @media(max-width:820px){.slab-view{height:220px}.calc output{min-height:480px!important}.film.top:not(.short) .fill-media img,.film.top:not(.short) .fill-media video{object-position:27% 50%}}
 .turn-track.on{height:240vh;height:240lvh}
+@media(pointer:coarse){footer li a{padding:10px 0}footer li{margin:0}.rows dd>a{display:inline-block;padding-block:11px;margin-block:-8px}}
